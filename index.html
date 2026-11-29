@@ -113,7 +113,14 @@ section { padding: 72px 0; }
 .who-item::before { content: "✓"; color: var(--gold); font-weight: 700; }
 
 /* How */
-.how { background: var(--ivory); }
+.articles { background: var(--ivory); }
+.articles-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.article-card { background: white; border: 1px solid var(--line); border-radius: 16px; padding: 28px; display: block; transition: border-color 0.2s; }
+.article-card:hover { border-color: var(--gold); }
+.article-card h3 { font-size: 1.35rem; color: var(--navy); margin-bottom: 10px; }
+.article-card p { color: var(--muted); margin-bottom: 16px; font-size: 0.98rem; }
+.article-card span { color: var(--gold); font-weight: 600; font-size: 0.95rem; }
+@media (max-width: 700px) { .articles-grid { grid-template-columns: 1fr; } }
 .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
 .step { text-align: center; }
 .step-num { width: 46px; height: 46px; background: var(--navy); color: var(--gold); border-radius: 50%; display: grid; place-items: center; font-weight: 600; margin: 0 auto 14px; }
@@ -378,6 +385,25 @@ footer { background: #0B1F3A; color: rgba(255,255,255,0.65); padding: 40px 0 28p
       <div class="who-item">Professionals 10–20 years from retirement</div>
       <div class="who-item">Retirees worried about care costs</div>
       <div class="who-item">Siblings who need to agree on a care plan</div>
+    </div>
+  </div>
+</section>
+
+<section class="articles" id="articles">
+  <div class="wrap">
+    <h2 class="section-title">Quiet guides</h2>
+    <p class="section-sub">Short notes on the practical and emotional side of caring for parents.</p>
+    <div class="articles-grid">
+      <a href="elder-care-costs-malaysia-2026.html" class="article-card">
+        <h3>The cost no one talks about until it arrives</h3>
+        <p>What care actually costs in Malaysia, the extras that surprise families, and why the money conversation is harder than the numbers.</p>
+        <span>Read the guide →</span>
+      </a>
+      <a href="when-they-say-im-fine.html" class="article-card">
+        <h3>When they say “I’m fine”</h3>
+        <p>A quieter look at dignity, worry, and how to talk about help without taking independence away.</p>
+        <span>Read the note →</span>
+      </a>
     </div>
   </div>
 </section>
