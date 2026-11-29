@@ -131,7 +131,11 @@ section { padding: 72px 0; }
 .final { background: var(--navy); color: white; text-align: center; padding: 80px 0; }
 .final h2 { font-size: clamp(1.9rem, 3.5vw, 2.6rem); margin-bottom: 14px; }
 .final p { opacity: 0.85; max-width: 480px; margin: 0 auto 28px; }
-.final small { display: block; margin-top: 14px; opacity: 0.6; font-size: 0.88rem; }
+.contact-form { max-width: 480px; margin: 28px auto 0; display: flex; flex-direction: column; gap: 12px; }
+.contact-form input, .contact-form textarea { width: 100%; padding: 14px 16px; border-radius: 12px; border: 1px solid rgba(255,255,255,0.25); background: rgba(255,255,255,0.08); color: white; font: inherit; font-size: 1rem; }
+.contact-form input::placeholder, .contact-form textarea::placeholder { color: rgba(255,255,255,0.55); }
+.contact-form button { margin-top: 6px; }
+.contact-form small { opacity: 0.65; font-size: 0.85rem; margin-top: 4px; }
 
 /* Chatbot */
 .chat-btn { position: fixed; right: 20px; bottom: 90px; z-index: 95; width: 68px; height: 68px; border-radius: 50%; background: #fff; border: 2px solid var(--line); cursor: pointer; box-shadow: 0 8px 24px rgba(11,31,58,0.12); display: grid; place-items: center; transition: transform 0.2s; }
@@ -439,9 +443,17 @@ footer { background: #0B1F3A; color: rgba(255,255,255,0.65); padding: 40px 0 28p
 <section class="final" id="contact">
   <div class="wrap">
     <h2>You do not have to figure this out alone.</h2>
-    <p>Book a free 30-minute call. We will listen, then show you whether a plan would help — with no pressure.</p>
-    <a href="mailto:hello@caregivercompassai.com?subject=Free%20Consultation" class="btn">Plan My Secure Future</a>
-    <small>Free consultation · No obligation · Malaysia</small>
+    <p>Leave your details and we will reply within one working day to arrange a free 30-minute call. No obligation.</p>
+    <form class="contact-form" action="https://formsubmit.co/hello@caregivercompassai.com" method="POST">
+      <input type="hidden" name="_subject" value="New free consultation request — CGC AI">
+      <input type="hidden" name="_next" value="https://caregivercompassai.github.io/cgc-ai-landing/?sent=1">
+      <input type="text" name="name" placeholder="Your name" required>
+      <input type="email" name="email" placeholder="Your email" required>
+      <input type="tel" name="phone" placeholder="Phone (optional)">
+      <textarea name="message" placeholder="What would you like help with? (care costs, insurance, siblings…)" rows="4"></textarea>
+      <button type="submit" class="btn">Request free consultation</button>
+      <small>We will only use this to reply to you. No spam.</small>
+    </form>
   </div>
 </section>
 
