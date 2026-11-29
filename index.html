@@ -3,7 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>CGC AI — Care for Your Parents. Protect Your Future.</title>
+<title>Elder Care & Retirement Planning for Malaysian Families | CGC AI</title>
+<meta name="description" content="Plan elder care, insurance, and retirement for your parents without draining your own future. See 2026 Malaysia care costs and book a free consultation.">
+<meta name="keywords" content="elder care Malaysia, nursing home cost, home care, retirement planning, insurance review, EPF, CGC AI">
+<meta property="og:title" content="Elder Care & Retirement Planning for Malaysian Families | CGC AI">
+<meta property="og:description" content="One clear plan for elder care, insurance, and retirement — so no one has to figure it out alone.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://caregivercompassai.com/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -27,6 +33,7 @@ a { color: inherit; text-decoration: none; }
 .btn-outline { background: transparent; border: 1.5px solid var(--navy); color: var(--navy); }
 .btn-outline:hover { background: var(--navy); color: white; }
 
+/* Header */
 header { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,0.96); backdrop-filter: blur(12px); border-bottom: 1px solid var(--line); }
 .header-inner { display: flex; align-items: center; justify-content: space-between; height: 70px; }
 .logo { font-family: 'Playfair Display', serif; font-size: 1.55rem; color: var(--navy); font-weight: 500; line-height: 1.1; }
@@ -35,6 +42,7 @@ header { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,0.
 .nav a { font-weight: 500; font-size: 0.95rem; }
 .menu-btn { display: none; background: none; border: none; font-size: 1.6rem; cursor: pointer; color: var(--navy); }
 
+/* Hero */
 .hero { padding: 80px 0 70px; background: var(--ivory); }
 .hero-grid { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 48px; align-items: center; }
 .hero h1 { font-size: clamp(2.6rem, 5vw, 3.8rem); line-height: 1.08; color: var(--navy); margin-bottom: 18px; }
@@ -45,6 +53,7 @@ header { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,0.
 .hero-visual { background: none; padding: 0; border-radius: 20px; overflow: hidden; }
 .hero-visual img { width: 100%; height: 100%; object-fit: cover; border-radius: 20px; display: block; }
 
+/* Sections */
 section { padding: 72px 0; }
 .section-title { font-size: clamp(1.9rem, 3.5vw, 2.5rem); color: var(--navy); text-align: center; margin-bottom: 12px; }
 .section-sub { text-align: center; color: var(--muted); max-width: 560px; margin: 0 auto 40px; }
@@ -54,6 +63,7 @@ section { padding: 72px 0; }
 .problem-card h3 { font-size: 1.4rem; color: var(--navy); margin-bottom: 10px; }
 .problem-card p { color: var(--muted); font-size: 0.98rem; }
 
+/* Cost table */
 .cost { background: var(--ivory); }
 .cost-table { width: 100%; border-collapse: collapse; background: white; border-radius: 16px; overflow: hidden; border: 1px solid var(--line); margin-top: 16px; }
 .cost-table th, .cost-table td { padding: 14px 18px; text-align: left; border-bottom: 1px solid var(--line); }
@@ -62,6 +72,7 @@ section { padding: 72px 0; }
 .cost-table td:nth-child(3) { font-weight: 600; color: var(--navy); white-space: nowrap; }
 .cost-note { font-size: 0.85rem; color: var(--muted); margin-top: 12px; text-align: center; }
 
+/* Compare */
 .compare { }
 .compare-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 8px; }
 .compare-card { background: white; border: 1px solid var(--line); border-radius: 16px; padding: 28px; }
@@ -73,7 +84,12 @@ section { padding: 72px 0; }
 @media (max-width: 700px) {
   .compare-grid { grid-template-columns: 1fr; }
 }
+@media (max-width: 700px) {
+  .cost-table { font-size: 0.9rem; }
+  .cost-table th, .cost-table td { padding: 10px 12px; }
+}
 
+/* Gap */
 .gap { background: var(--ivory); }
 .gap-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; }
 .gap-card { background: white; border: 1px solid var(--line); border-radius: 18px; padding: 36px; text-align: center; }
@@ -81,6 +97,7 @@ section { padding: 72px 0; }
 .gap-card .big { font-family: 'Playfair Display', serif; font-size: 3.4rem; color: var(--navy); margin: 8px 0; }
 .gap-card p { color: var(--muted); margin-bottom: 20px; }
 
+/* Services */
 .services { background: var(--white); }
 .services-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
 .service-card { border: 1px solid var(--line); border-radius: 16px; padding: 28px; background: var(--white); }
@@ -88,12 +105,14 @@ section { padding: 72px 0; }
 .service-card p { color: var(--muted); margin-bottom: 16px; }
 .service-card ul { list-style: none; }
 .service-card li { padding: 5px 0 5px 18px; position: relative; font-size: 0.97rem; }
-.service-card li::before { content: "\2192"; position: absolute; left: 0; color: var(--gold); }
+.service-card li::before { content: "→"; position: absolute; left: 0; color: var(--gold); }
 
+/* Who */
 .who-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; max-width: 860px; margin: 0 auto; }
 .who-item { background: var(--ivory); border-radius: 12px; padding: 16px 20px; display: flex; align-items: center; gap: 10px; font-size: 1rem; }
-.who-item::before { content: "\2713"; color: var(--gold); font-weight: 700; }
+.who-item::before { content: "✓"; color: var(--gold); font-weight: 700; }
 
+/* How */
 .how { background: var(--ivory); }
 .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
 .step { text-align: center; }
@@ -101,14 +120,13 @@ section { padding: 72px 0; }
 .step h3 { font-size: 1.15rem; color: var(--navy); margin-bottom: 6px; }
 .step p { color: var(--muted); font-size: 0.92rem; }
 
+/* Final */
 .final { background: var(--navy); color: white; text-align: center; padding: 80px 0; }
 .final h2 { font-size: clamp(1.9rem, 3.5vw, 2.6rem); margin-bottom: 14px; }
 .final p { opacity: 0.85; max-width: 480px; margin: 0 auto 28px; }
 .final small { display: block; margin-top: 14px; opacity: 0.6; font-size: 0.88rem; }
 
-.sticky-cta { display: none; position: fixed; bottom: 0; left: 0; right: 0; background: white; border-top: 1px solid var(--line); padding: 12px 20px calc(12px + env(safe-area-inset-bottom)); z-index: 90; box-shadow: 0 -4px 20px rgba(0,0,0,0.06); }
-.sticky-cta .btn { width: 100%; }
-
+/* Chatbot */
 .chat-btn { position: fixed; right: 20px; bottom: 90px; z-index: 95; width: 60px; height: 60px; border-radius: 50%; background: var(--navy); color: white; border: none; cursor: pointer; box-shadow: 0 8px 24px rgba(11,31,58,0.25); display: grid; place-items: center; font-size: 1.5rem; transition: transform 0.2s; }
 .chat-btn:hover { transform: scale(1.05); }
 .chat-window { position: fixed; right: 20px; bottom: 160px; z-index: 96; width: min(380px, calc(100vw - 40px)); height: 480px; background: white; border-radius: 20px; box-shadow: 0 20px 50px rgba(0,0,0,0.15); display: flex; flex-direction: column; overflow: hidden; border: 1px solid var(--line); }
@@ -127,6 +145,12 @@ section { padding: 72px 0; }
 .chat-input { display: flex; gap: 8px; padding: 12px; background: white; border-top: 1px solid var(--line); }
 .chat-input input { flex: 1; border: 1px solid var(--line); border-radius: 999px; padding: 10px 14px; font: inherit; font-size: 0.95rem; }
 .chat-input button { background: var(--gold); border: none; border-radius: 999px; padding: 0 16px; font-weight: 600; cursor: pointer; color: var(--navy); }
+@media (max-width: 860px) {
+  .chat-btn { bottom: 100px; }
+  .chat-window { bottom: 170px; height: 420px; }
+}
+.sticky-cta { display: none; position: fixed; bottom: 0; left: 0; right: 0; background: white; border-top: 1px solid var(--line); padding: 12px 20px calc(12px + env(safe-area-inset-bottom)); z-index: 90; box-shadow: 0 -4px 20px rgba(0,0,0,0.06); }
+.sticky-cta .btn { width: 100%; }
 
 footer { background: #0B1F3A; color: rgba(255,255,255,0.65); padding: 40px 0 28px; font-size: 0.88rem; }
 .footer-inner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
@@ -138,6 +162,7 @@ footer { background: #0B1F3A; color: rgba(255,255,255,0.65); padding: 40px 0 28p
   .menu-btn { display: block; }
   .hero { padding: 48px 0 40px; }
   .hero-grid { grid-template-columns: 1fr; gap: 28px; }
+  .hero-visual { padding: 28px 24px; }
   .hero-cta { flex-direction: column; }
   .hero-cta .btn { width: 100%; }
   section { padding: 56px 0; }
@@ -145,8 +170,6 @@ footer { background: #0B1F3A; color: rgba(255,255,255,0.65); padding: 40px 0 28p
   .sticky-cta { display: block; }
   body { padding-bottom: 80px; }
   .final { padding: 64px 0; }
-  .chat-btn { bottom: 100px; }
-  .chat-window { bottom: 170px; height: 420px; }
 }
 </style>
 </head>
@@ -412,6 +435,7 @@ footer { background: #0B1F3A; color: rgba(255,255,255,0.65); padding: 40px 0 28p
   <a href="#contact" class="btn">Plan My Secure Future</a>
 </div>
 
+<!-- Chatbot -->
 <button class="chat-btn" id="chatOpen" aria-label="Chat with us">💬</button>
 <div class="chat-window" id="chat" hidden>
   <div class="chat-header">
