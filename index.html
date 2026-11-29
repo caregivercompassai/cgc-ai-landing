@@ -127,14 +127,13 @@ section { padding: 72px 0; }
 .final small { display: block; margin-top: 14px; opacity: 0.6; font-size: 0.88rem; }
 
 /* Chatbot */
-.chat-btn { position: fixed; right: 20px; bottom: 90px; z-index: 95; width: 64px; height: 64px; border-radius: 50%; background: #fff; border: 2px solid var(--line); cursor: pointer; box-shadow: 0 8px 24px rgba(11,31,58,0.12); display: grid; place-items: center; transition: transform 0.2s; }
-.chat-btn:hover { transform: scale(1.06); }
-.bot-face { position: relative; width: 36px; height: 28px; }
-.bot-eye { position: absolute; top: 6px; width: 8px; height: 10px; background: var(--navy); border-radius: 50%; animation: blink 3.2s infinite; }
-.bot-eye.left { left: 4px; }
-.bot-eye.right { right: 4px; }
-.bot-smile { position: absolute; bottom: 2px; left: 50%; transform: translateX(-50%); width: 14px; height: 6px; border-bottom: 2px solid var(--navy); border-radius: 0 0 10px 10px; }
-@keyframes blink { 0%, 92%, 100% { height: 10px; } 95% { height: 2px; } }
+.chat-btn { position: fixed; right: 20px; bottom: 90px; z-index: 95; width: 68px; height: 68px; border-radius: 50%; background: #fff; border: 2px solid var(--line); cursor: pointer; box-shadow: 0 8px 24px rgba(11,31,58,0.12); display: grid; place-items: center; transition: transform 0.2s; }
+.chat-btn:hover { transform: scale(1.05); }
+.bot-face { position: relative; width: 40px; height: 24px; }
+.bot-eye { position: absolute; top: 4px; width: 9px; height: 16px; background: var(--navy); border-radius: 5px; animation: blink 4s infinite; transition: transform 0.08s linear; }
+.bot-eye.left { left: 3px; }
+.bot-eye.right { right: 3px; }
+@keyframes blink { 0%, 90%, 100% { height: 16px; } 94% { height: 2px; } }
 .chat-window { position: fixed; right: 20px; bottom: 160px; z-index: 96; width: min(380px, calc(100vw - 40px)); height: 480px; background: white; border-radius: 20px; box-shadow: 0 20px 50px rgba(0,0,0,0.15); display: flex; flex-direction: column; overflow: hidden; border: 1px solid var(--line); }
 .chat-window[hidden] { display: none; }
 .chat-header { background: var(--navy); color: white; padding: 16px 18px; display: flex; justify-content: space-between; align-items: center; }
@@ -472,6 +471,23 @@ footer { background: #0B1F3A; color: rgba(255,255,255,0.65); padding: 40px 0 28p
   var form = document.getElementById('chatForm');
   var input = document.getElementById('chatText');
   var started = false;
+  var eyeL = document.getElementById('eyeL');
+  var eyeR = document.getElementById('eyeR');
+
+  document.addEventListener('mousemove', function(e){
+    if (!eyeL || !eyeR) return;
+    var rect = openBtn.getBoundingClientRect();
+    var cx = rect.left + rect.width / 2;
+    var cy = rect.top + rect.height / 2;
+    var dx = e.clientX - cx;
+    var dy = e.clientY - cy;
+    var dist = Math.sqrt(dx*dx + dy*dy) || 1;
+    var max = 5;
+    var ox = (dx / dist) * max;
+    var oy = (dy / dist) * max;
+    eyeL.style.transform = 'translate(' + ox + 'px,' + oy + 'px)';
+    eyeR.style.transform = 'translate(' + ox + 'px,' + oy + 'px)';
+  });
 
   var answers = {
     start: { t: "Hello, I'm CGC AI. I can help with elder care planning, insurance reviews, or booking a free consultation. What would you like to know?", q: ['gap','care','insurance','book'] },
