@@ -51,6 +51,7 @@ header { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,0.
 .hero .lead { font-size: 1.15rem; color: var(--muted); max-width: 480px; margin-bottom: 28px; }
 .hero-cta { display: flex; gap: 14px; flex-wrap: wrap; }
 .hero-note { font-size: 0.9rem; color: var(--muted); margin-top: 14px; }
+.hero-note a { color: var(--navy); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
 .hero-visual { background: none; padding: 0; border-radius: 20px; overflow: hidden; }
 .hero-visual img { width: 100%; height: 100%; object-fit: cover; border-radius: 20px; display: block; }
 
@@ -136,6 +137,9 @@ section { padding: 72px 0; }
 .final { background: var(--navy); color: white; text-align: center; padding: 80px 0; }
 .final h2 { font-size: clamp(1.9rem, 3.5vw, 2.6rem); margin-bottom: 14px; }
 .final p { opacity: 0.85; max-width: 480px; margin: 0 auto 28px; }
+.final-actions { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+.btn-wa { background: transparent; color: white; border: 1.5px solid rgba(255,255,255,0.75); }
+.btn-wa:hover { background: white; color: var(--navy); }
 .contact-form { max-width: 480px; margin: 28px auto 0; display: flex; flex-direction: column; gap: 12px; }
 .contact-form input, .contact-form textarea { width: 100%; padding: 14px 16px; border-radius: 12px; border: 1px solid rgba(255,255,255,0.25); background: rgba(255,255,255,0.08); color: white; font: inherit; font-size: 1rem; }
 .contact-form input::placeholder, .contact-form textarea::placeholder { color: rgba(255,255,255,0.55); }
@@ -218,7 +222,7 @@ footer { background: #0B1F3A; color: rgba(255,255,255,0.65); padding: 40px 0 28p
         <a href="#contact" class="btn">Plan My Secure Future</a>
         <a href="#gap" class="btn-outline">See the protection gap</a>
       </div>
-      <p class="hero-note">Free 30-minute consultation · No obligation</p>
+      <p class="hero-note">Free 30-minute consultation · No obligation<br><a href="https://wa.me/60177161626?text=I%20would%20like%20a%20free%20cover%20review%20for%20my%20parents." target="_blank" rel="noopener">Or WhatsApp us</a></p>
     </div>
     <div class="hero-visual">
       <img src="hero-family.jpg" alt="Adult daughter with her mother, planning together">
@@ -475,7 +479,10 @@ footer { background: #0B1F3A; color: rgba(255,255,255,0.65); padding: 40px 0 28p
   <div class="wrap">
     <h2>You do not have to figure this out alone.</h2>
     <p>Book a free 30-minute call. We will listen, then show you whether a plan would help — with no pressure.</p>
-    <a href="https://calendly.com/caregivercompassai/free-30-min-consultation" target="_blank" rel="noopener" class="btn">Book free consultation</a>
+    <div class="final-actions">
+      <a href="https://calendly.com/caregivercompassai/free-30-min-consultation" target="_blank" rel="noopener" class="btn">Book free consultation</a>
+      <a href="https://wa.me/60177161626?text=I%20would%20like%20a%20free%20cover%20review%20for%20my%20parents." target="_blank" rel="noopener" class="btn btn-wa">WhatsApp us</a>
+    </div>
     <small>Free · No obligation · Malaysia time</small>
   </div>
 </section>
@@ -488,6 +495,7 @@ footer { background: #0B1F3A; color: rgba(255,255,255,0.65); padding: 40px 0 28p
     </div>
     <div class="footer-links">
       <a href="https://www.youtube.com/channel/UCpQKE-CNlYAvKs0THJU-YdQ" target="_blank" rel="noopener">YouTube</a>
+      <a href="https://wa.me/60177161626?text=I%20would%20like%20a%20free%20cover%20review%20for%20my%20parents." target="_blank" rel="noopener">WhatsApp</a>
       <a href="mailto:hello@caregivercompassai.com">Contact</a>
     </div>
   </div>
